@@ -52,10 +52,6 @@ One repo per channel. All count per package except copr-downloads. The channels 
 How to cite the site, and the packages it measures:
 [how to cite](https://observe.rstats.dev/about#run).
 
-## License
-
-The code is proprietary; see the LICENSE file of the repository where it has one. The data is drawn from CRAN, Bioconductor, and the other sources each README names, and their terms apply.
-
 ## Feedback
 
 Found a bug, a wrong number, or a missing package? Report it at [r-observatory/feedback](https://github.com/r-observatory/feedback/issues/new/choose). All feedback about R Observatory, the site, the data, and the pipelines, is tracked in one place.
